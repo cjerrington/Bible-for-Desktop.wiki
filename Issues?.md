@@ -1,0 +1,1 @@
+If you have issues or comments please create an [Issue](https://github.com/cjerrington/Bible-for-Desktop/issues) and I will look into it and get back to you. 
